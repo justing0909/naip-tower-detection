@@ -5,6 +5,12 @@ data/nlcd_*.tif
 data/collected/osm_va_*.json
 data/collected/osm_va_*.geojson
 
+# Rebalancing: raw/clipped NAIP tiles and generated patches are bulk pixel
+# data, trivially regenerable from Planetary Computer (see rebalancing/scripts/
+# pull_rebalancing_imagery.py) -- keep only the code and the small candidate-
+# corridor JSONs in git, same convention as data/naip/ above.
+rebalancing/imagery/
+
 # Model weights - store on Google Drive
 outputs/weights/
 
